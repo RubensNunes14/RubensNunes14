@@ -1,16 +1,34 @@
-## Hi there 👋
+# Olá, eu sou Rubens 👋
 
-<!--
-**RubensNunes14/RubensNunes14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profissional de Quality Assurance focado em qualidade de software e melhoria contínua.
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atuo na área de QA realizando testes manuais, criação de cenários de teste e análise de qualidade de aplicações.
+
+## Habilidades
+
+- Testes Manuais
+- Testes Exploratórios
+- Criação de Casos de Teste
+- Bug Reports
+- Testes de API
+- Automação de Testes
+
+## Ferramentas
+
+- Cypress
+- Postman
+- Git
+- GitHub
+- Jira
+
+## Projetos de QA
+
+- Ecommerce QA Testing Project
+- SauceDemo QA Testing
+- Test Automation Examples
+
+## Contato
+
+LinkedIn: coloque seu link aqui
