@@ -1,34 +1,52 @@
 # Olá, eu sou Rubens 👋
 
-Profissional de Quality Assurance focado em qualidade de software e melhoria contínua.
+Profissional de Quality Assurance focado em garantir qualidade de software através de testes estruturados, análise de requisitos e melhoria contínua de processos.
 
-## Sobre mim
+Tenho experiência em testes manuais, criação de cenários de teste, identificação de bugs e documentação de testes.
 
-Atuo na área de QA realizando testes manuais, criação de cenários de teste e análise de qualidade de aplicações.
+---
 
-## Habilidades
+# Sobre mim
 
-- Testes Manuais
-- Testes Exploratórios
-- Criação de Casos de Teste
-- Bug Reports
-- Testes de API
-- Automação de Testes
+Atuo na área de QA trabalhando com validação de funcionalidades, análise de qualidade de aplicações e criação de estratégias de testes.
 
-## Ferramentas
+Interesses profissionais:
 
-- Cypress
-- Postman
-- Git
-- GitHub
-- Jira
+- Quality Assurance
+- Test Automation
+- Test Strategy
+- Software Quality Engineering
 
-## Projetos de QA
+---
 
-- Ecommerce QA Testing Project
-- SauceDemo QA Testing
-- Test Automation Examples
+# Habilidades de QA
 
-## Contato
+Testes Manuais  
+Testes Exploratórios  
+Criação de Casos de Teste  
+criação de automações
+Planejamento de Testes  
+Bug Reports  
+Test Execution  
+Test Analysis  
 
-LinkedIn: coloque seu link aqui
+---
+
+# Tipos de testes
+
+Testes funcionais  
+Testes exploratórios  
+Testes de regressão  
+Testes de interface  
+Testes de API  
+
+---
+
+LinkedIn  
+(https://www.linkedin.com/in/rubens-fagundes-b61616303/)
+
+---
+
+# Objetivo profissional
+
+Continuar evoluindo na área de Quality Assurance, contribuindo para a entrega de software de alta qualidade e melhor experiência para os usuários.
